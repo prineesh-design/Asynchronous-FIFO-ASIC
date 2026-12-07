@@ -1,0 +1,71 @@
+****************************************
+Report : qor
+Design : async_fifo
+Version: T-2022.03-SP2
+Date   : Mon Dec  7 01:48:05 2026
+****************************************
+
+  Timing Path Group 'rd_clk' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                    0.90
+  Critical Path Slack:                     4.90
+  Total Negative Slack:                    0.00
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'wr_clk' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                           11
+  Critical Path Length:                    4.00
+  Critical Path Slack:                     6.01
+  Total Negative Slack:                    0.00
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'rd_clk' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            3
+  Critical Path Length:                    0.77
+  Critical Path Slack:                     0.28
+  Total Negative Slack:                    0.00
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'wr_clk' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            3
+  Critical Path Length:                    0.76
+  Critical Path Slack:                     0.27
+  Total Negative Slack:                    0.00
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Area
+  ---------------------------------------------
+  Net Interconnect area:                 227.74
+  Total cell area:                      1701.24
+  Design Area:                          1928.98
+  ---------------------------------------------
+
+
+  Cell & Pin Count
+  ---------------------------------------------
+  Pin Count:                               1513
+  Hierarchical Cell Count:                    0
+  Hierarchical Port Count:                    0
+  Leaf Cell Count:                          417
+  ---------------------------------------------
+
+
+  Design Rule Violations
+  ---------------------------------------------
+  Total No. of Pins in Design:             1513
+  max_capacitance Count:                     13
+  max_transition Count:                      87
+  max_capacitance Cost:                   58.69
+  max_transition Cost:                    10.59
+  Total DRC Cost:                         69.28
+  ---------------------------------------------
+
+1

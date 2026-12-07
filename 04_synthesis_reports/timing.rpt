@@ -1,0 +1,94 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : async_fifo
+Version: V-2023.12-SP5
+Date   : Fri Jul 24 22:32:29 2026
+****************************************
+
+Operating Conditions: ss0p95v125c   Library: saed32hvt_ss0p95v125c
+Wire Load Model Mode: enclosed
+
+  Startpoint: dout_reg[0]
+              (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout[0] (output port clocked by rd_clk)
+  Path Group: rd_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  async_fifo         8000                  saed32hvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock rd_clk (rise edge)                 0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  dout_reg[0]/CLK (DFFARX2_HVT)            0.00       0.00 r
+  dout_reg[0]/Q (DFFARX2_HVT)              0.31       0.31 r
+  dout[0] (out)                            0.00       0.31 r
+  data arrival time                                   0.31
+
+  clock rd_clk (rise edge)                 8.00       8.00
+  clock network delay (ideal)              0.00       8.00
+  clock uncertainty                       -0.20       7.80
+  output external delay                   -2.00       5.80
+  data required time                                  5.80
+  -----------------------------------------------------------
+  data required time                                  5.80
+  data arrival time                                  -0.31
+  -----------------------------------------------------------
+  slack (MET)                                         5.49
+
+
+  Startpoint: wr_en (input port clocked by wr_clk)
+  Endpoint: full_reg (rising edge-triggered flip-flop clocked by wr_clk)
+  Path Group: wr_clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  async_fifo         8000                  saed32hvt_ss0p95v125c
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock wr_clk (rise edge)                 0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  input external delay                     2.00       2.00 f
+  wr_en (in)                               0.00       2.00 f
+  U313/Y (AND2X1_HVT)                      0.08       2.08 f
+  U314/Y (NAND2X0_HVT)                     0.07       2.16 r
+  U308/Y (IBUFFX4_LVT)                     0.06       2.22 f
+  U319/Y (AND2X1_HVT)                      0.08       2.29 f
+  U295/Y (NAND2X0_HVT)                     0.05       2.34 r
+  U296/Y (IBUFFX4_LVT)                     0.05       2.40 f
+  U291/Y (IBUFFX4_LVT)                     0.05       2.45 r
+  U292/Y (IBUFFX4_LVT)                     0.05       2.50 f
+  U312/Y (IBUFFX4_LVT)                     0.05       2.56 r
+  U298/Y (IBUFFX4_LVT)                     0.05       2.61 f
+  U299/Y (IBUFFX4_LVT)                     0.06       2.66 r
+  U338/Y (AO22X1_HVT)                      0.10       2.76 r
+  U339/Y (OA222X1_HVT)                     0.14       2.90 r
+  U342/Y (OAI22X1_HVT)                     0.14       3.04 f
+  U343/Y (AO221X1_HVT)                     0.07       3.12 f
+  U345/Y (NOR3X0_HVT)                      0.13       3.24 r
+  full_reg/D (DFFARX2_HVT)                 0.00       3.24 r
+  data arrival time                                   3.24
+
+  clock wr_clk (rise edge)                10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  clock uncertainty                       -0.20       9.80
+  full_reg/CLK (DFFARX2_HVT)               0.00       9.80 r
+  library setup time                      -0.08       9.72
+  data required time                                  9.72
+  -----------------------------------------------------------
+  data required time                                  9.72
+  data arrival time                                  -3.24
+  -----------------------------------------------------------
+  slack (MET)                                         6.48
+
+
+1

@@ -1,0 +1,60 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : async_fifo
+Version: V-2023.12-SP5
+Date   : Fri Jul 24 22:32:29 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed32hvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/ASYNC_FIFO/synthesis/inputs/saed32hvt_ss0p95v125c.db)
+    saed32lvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/ASYNC_FIFO/synthesis/inputs/saed32lvt_ss0p95v125c.db)
+    saed32rvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/ASYNC_FIFO/synthesis/inputs/saed32rvt_ss0p95v125c.db)
+
+
+Operating Conditions: ss0p95v125c   Library: saed32hvt_ss0p95v125c
+Wire Load Model Mode: enclosed
+
+Design        Wire Load Model            Library
+------------------------------------------------
+async_fifo             8000              saed32hvt_ss0p95v125c
+
+
+Global Operating Voltage = 0.95 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =  67.9169 uW   (98%)
+  Net Switching Power  =   1.5689 uW    (2%)
+                         ---------
+Total Dynamic Power    =  69.4857 uW  (100%)
+
+Cell Leakage Power     = 117.4995 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network     62.3174            0.0000            0.0000           62.3174  (  33.33%)  i
+register           0.4670            0.2505        1.7342e+07           18.0591  (   9.66%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      5.1324            1.3184        1.0016e+08          106.6087  (  57.01%)
+--------------------------------------------------------------------------------------------------
+Total             67.9168 uW         1.5689 uW     1.1750e+08 pW       186.9852 uW
+1

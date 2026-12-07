@@ -1,0 +1,29 @@
+Using libraries: async_fifo.nlib saed32_1p9m_tech saed32_lvt saed32_rvt saed32_hvt saed32_sram_lp
+Visiting block async_fifo.nlib:signoff_final.design
+Design 'async_fifo' was successfully linked.
+****************************************
+Report : report_utilization
+Design : async_fifo
+Version: U-2022.12-SP3
+Date   : Mon Dec  7 21:23:44 2026
+****************************************
+Utilization Ratio:			0.8155
+Utilization options:
+ - Area calculation based on:		site_row of block signoff_final
+ - Categories of objects excluded:	hard_macros macro_keepouts soft_macros io_cells hard_blockages 
+Total Area:				2086.0140
+Total Capacity Area:			2086.0140
+Total Area of cells:			1701.2399
+Area of excluded objects:
+ - hard_macros         :		0.0000
+ - macro_keepouts      :		0.0000
+ - soft_macros         :		0.0000
+ - io_cells            :		0.0000
+ - hard_blockages      :		0.0000
+Total Area of excluded objects:		0.0000
+Ratio of excluded objects:		0.0000
+
+Utilization of site-rows with:
+ - Site 'unit':				0.8155
+
+0.8155

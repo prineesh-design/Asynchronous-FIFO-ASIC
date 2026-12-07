@@ -1,0 +1,341 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-slack_lesser_than 100.00
+	-max_paths 10
+	-sort_by slack
+Design : async_fifo
+Version: T-2022.03-SP2
+Date   : Mon Dec  7 01:48:05 2026
+****************************************
+
+
+  Startpoint: wr_ptr_bin_reg[2]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Endpoint: mem_reg[1][5]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Last common pin: ZCTSBUF_3294_f_2084/Y
+  Path Group: wr_clk
+  Path Type: min
+
+  Point                                               Incr       Path
+  --------------------------------------------------------------------------
+  clock wr_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.25       0.25
+  wr_ptr_bin_reg[2]/CLK (DFFARX1_HVT)                 0.00       0.25 r
+  wr_ptr_bin_reg[2]/QN (DFFARX1_HVT)                  0.23 &     0.48 r
+  U311/Y (NAND3X2_HVT)                                0.19 &     0.67 f
+  U397/Y (AO22X1_HVT)                                 0.09 &     0.76 f
+  mem_reg[1][5]/D (DFFX1_HVT)                         0.00 &     0.76 f
+  data arrival time                                              0.76
+
+  clock wr_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.27       0.27
+  clock reconvergence pessimism                      -0.00       0.26
+  clock uncertainty                                   0.20       0.46
+  mem_reg[1][5]/CLK (DFFX1_HVT)                                  0.46 r
+  library hold time                                   0.03       0.49
+  data required time                                             0.49
+  --------------------------------------------------------------------------
+  data required time                                             0.49
+  data arrival time                                             -0.76
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.27
+
+
+  Startpoint: rd_ptr_sync2_reg[1]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Endpoint: full_reg (rising edge-triggered flip-flop clocked by wr_clk)
+  Last common pin: ZCTSBUF_3120_f_2081/Y
+  Path Group: wr_clk
+  Path Type: min
+
+  Point                                                 Incr       Path
+  ----------------------------------------------------------------------------
+  clock wr_clk (rise edge)                              0.00       0.00
+  clock network delay (propagated)                      0.25       0.25
+  rd_ptr_sync2_reg[1]/CLK (DFFARX1_HVT)                 0.00       0.25 r
+  rd_ptr_sync2_reg[1]/Q (DFFARX1_HVT)                   0.28 &     0.53 f
+  U344/SO (HADDX1_HVT)                                  0.09 &     0.62 r
+  U345/Y (NOR3X1_HVT)                                   0.12 &     0.74 f
+  full_reg/D (DFFARX1_HVT)                              0.00 &     0.74 f
+  data arrival time                                                0.74
+
+  clock wr_clk (rise edge)                              0.00       0.00
+  clock network delay (propagated)                      0.26       0.26
+  clock reconvergence pessimism                        -0.01       0.25
+  clock uncertainty                                     0.20       0.45
+  full_reg/CLK (DFFARX1_HVT)                                       0.45 r
+  library hold time                                     0.02       0.47
+  data required time                                               0.47
+  ----------------------------------------------------------------------------
+  data required time                                               0.47
+  data arrival time                                               -0.74
+  ----------------------------------------------------------------------------
+  slack (MET)                                                      0.27
+
+
+  Startpoint: wr_ptr_sync2_reg[0]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: empty_reg (rising edge-triggered flip-flop clocked by rd_clk)
+  Last common pin: ZCTSBUF_1111_f_1929/Y
+  Path Group: rd_clk
+  Path Type: min
+
+  Point                                                 Incr       Path
+  ----------------------------------------------------------------------------
+  clock rd_clk (rise edge)                              0.00       0.00
+  clock network delay (propagated)                      0.29       0.29
+  wr_ptr_sync2_reg[0]/CLK (DFFARX1_HVT)                 0.00       0.29 r
+  wr_ptr_sync2_reg[0]/Q (DFFARX1_HVT)                   0.27 &     0.55 f
+  U334/SO (HADDX1_HVT)                                  0.08 &     0.64 r
+  U335/Y (NOR4X1_HVT)                                   0.14 &     0.77 f
+  empty_reg/D (DFFASX1_HVT)                             0.00 &     0.77 f
+  data arrival time                                                0.77
+
+  clock rd_clk (rise edge)                              0.00       0.00
+  clock network delay (propagated)                      0.30       0.30
+  clock reconvergence pessimism                        -0.02       0.29
+  clock uncertainty                                     0.20       0.49
+  empty_reg/CLK (DFFASX1_HVT)                                      0.49 r
+  library hold time                                     0.01       0.50
+  data required time                                               0.50
+  ----------------------------------------------------------------------------
+  data required time                                               0.50
+  data arrival time                                               -0.77
+  ----------------------------------------------------------------------------
+  slack (MET)                                                      0.28
+
+
+  Startpoint: wr_ptr_bin_reg[2]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Endpoint: mem_reg[1][3]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Last common pin: ZCTSBUF_3294_f_2084/Y
+  Path Group: wr_clk
+  Path Type: min
+
+  Point                                               Incr       Path
+  --------------------------------------------------------------------------
+  clock wr_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.25       0.25
+  wr_ptr_bin_reg[2]/CLK (DFFARX1_HVT)                 0.00       0.25 r
+  wr_ptr_bin_reg[2]/QN (DFFARX1_HVT)                  0.23 &     0.48 r
+  U311/Y (NAND3X2_HVT)                                0.19 &     0.67 f
+  U399/Y (AO22X1_HVT)                                 0.09 &     0.76 f
+  mem_reg[1][3]/D (DFFX1_HVT)                         0.00 &     0.76 f
+  data arrival time                                              0.76
+
+  clock wr_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.26       0.26
+  clock reconvergence pessimism                      -0.00       0.25
+  clock uncertainty                                   0.20       0.45
+  mem_reg[1][3]/CLK (DFFX1_HVT)                                  0.45 r
+  library hold time                                   0.02       0.47
+  data required time                                             0.47
+  --------------------------------------------------------------------------
+  data required time                                             0.47
+  data arrival time                                             -0.76
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.29
+
+
+  Startpoint: wr_ptr_bin_reg[2]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Endpoint: mem_reg[1][4]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Last common pin: ZCTSBUF_3294_f_2084/Y
+  Path Group: wr_clk
+  Path Type: min
+
+  Point                                               Incr       Path
+  --------------------------------------------------------------------------
+  clock wr_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.25       0.25
+  wr_ptr_bin_reg[2]/CLK (DFFARX1_HVT)                 0.00       0.25 r
+  wr_ptr_bin_reg[2]/QN (DFFARX1_HVT)                  0.23 &     0.48 r
+  U311/Y (NAND3X2_HVT)                                0.19 &     0.67 f
+  U398/Y (AO22X1_HVT)                                 0.09 &     0.76 f
+  mem_reg[1][4]/D (DFFX1_HVT)                         0.00 &     0.76 f
+  data arrival time                                              0.76
+
+  clock wr_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.26       0.26
+  clock reconvergence pessimism                      -0.00       0.25
+  clock uncertainty                                   0.20       0.45
+  mem_reg[1][4]/CLK (DFFX1_HVT)                                  0.45 r
+  library hold time                                   0.02       0.47
+  data required time                                             0.47
+  --------------------------------------------------------------------------
+  data required time                                             0.47
+  data arrival time                                             -0.76
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.29
+
+
+  Startpoint: dout_reg[5]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout_reg[5]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Last common pin: ZCTSBUF_1111_f_1929/Y
+  Path Group: rd_clk
+  Path Type: min
+
+  Point                                           Incr       Path
+  ----------------------------------------------------------------------
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.29       0.29
+  dout_reg[5]/CLK (DFFARX1_HVT)                   0.00       0.29 r
+  dout_reg[5]/Q (DFFARX1_HVT)                     0.28 &     0.57 f
+  ctmTdsLR_1_1020/Y (MUX41X1_HVT)                 0.20 &     0.78 f
+  dout_reg[5]/D (DFFARX1_HVT)                     0.00 &     0.78 f
+  data arrival time                                          0.78
+
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.30       0.30
+  clock reconvergence pessimism                  -0.02       0.29
+  clock uncertainty                               0.20       0.49
+  dout_reg[5]/CLK (DFFARX1_HVT)                              0.49 r
+  library hold time                               0.00       0.49
+  data required time                                         0.49
+  ----------------------------------------------------------------------
+  data required time                                         0.49
+  data arrival time                                         -0.78
+  ----------------------------------------------------------------------
+  slack (MET)                                                0.29
+
+
+  Startpoint: wr_ptr_bin_reg[2]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Endpoint: mem_reg[1][1]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Last common pin: ZCTSBUF_3294_f_2084/Y
+  Path Group: wr_clk
+  Path Type: min
+
+  Point                                               Incr       Path
+  --------------------------------------------------------------------------
+  clock wr_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.25       0.25
+  wr_ptr_bin_reg[2]/CLK (DFFARX1_HVT)                 0.00       0.25 r
+  wr_ptr_bin_reg[2]/QN (DFFARX1_HVT)                  0.23 &     0.48 r
+  U311/Y (NAND3X2_HVT)                                0.19 &     0.67 f
+  U401/Y (AO22X1_HVT)                                 0.09 &     0.76 f
+  mem_reg[1][1]/D (DFFX1_HVT)                         0.00 &     0.76 f
+  data arrival time                                              0.76
+
+  clock wr_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.26       0.26
+  clock reconvergence pessimism                      -0.00       0.25
+  clock uncertainty                                   0.20       0.45
+  mem_reg[1][1]/CLK (DFFX1_HVT)                                  0.45 r
+  library hold time                                   0.02       0.47
+  data required time                                             0.47
+  --------------------------------------------------------------------------
+  data required time                                             0.47
+  data arrival time                                             -0.76
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.29
+
+
+  Startpoint: dout_reg[6]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout_reg[6]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Last common pin: ZCTSBUF_1111_f_1929/Y
+  Path Group: rd_clk
+  Path Type: min
+
+  Point                                           Incr       Path
+  ----------------------------------------------------------------------
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.29       0.29
+  dout_reg[6]/CLK (DFFARX1_HVT)                   0.00       0.29 r
+  dout_reg[6]/Q (DFFARX1_HVT)                     0.29 &     0.57 f
+  ctmTdsLR_1_1019/Y (MUX41X1_HVT)                 0.21 &     0.78 f
+  dout_reg[6]/D (DFFARX1_HVT)                     0.00 &     0.78 f
+  data arrival time                                          0.78
+
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.30       0.30
+  clock reconvergence pessimism                  -0.02       0.29
+  clock uncertainty                               0.20       0.49
+  dout_reg[6]/CLK (DFFARX1_HVT)                              0.49 r
+  library hold time                               0.00       0.49
+  data required time                                         0.49
+  ----------------------------------------------------------------------
+  data required time                                         0.49
+  data arrival time                                         -0.78
+  ----------------------------------------------------------------------
+  slack (MET)                                                0.29
+
+
+  Startpoint: rd_ptr_bin_reg[0]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: rd_ptr_bin_reg[1]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Last common pin: ZCTSBUF_1111_f_1929/Y
+  Path Group: rd_clk
+  Path Type: min
+
+  Point                                               Incr       Path
+  --------------------------------------------------------------------------
+  clock rd_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.29       0.29
+  rd_ptr_bin_reg[0]/CLK (DFFARX1_HVT)                 0.00       0.29 r
+  rd_ptr_bin_reg[0]/Q (DFFARX1_HVT)                   0.29 &     0.58 f
+  U318/Y (OAI221X1_HVT)                               0.16 &     0.74 r
+  HFSINV_115_f_3/Y (INVX0_HVT)                        0.05 &     0.79 f
+  rd_ptr_bin_reg[1]/D (DFFARX1_HVT)                   0.00 &     0.79 f
+  data arrival time                                              0.79
+
+  clock rd_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.30       0.30
+  clock reconvergence pessimism                      -0.02       0.29
+  clock uncertainty                                   0.20       0.49
+  rd_ptr_bin_reg[1]/CLK (DFFARX1_HVT)                            0.49 r
+  library hold time                                   0.01       0.49
+  data required time                                             0.49
+  --------------------------------------------------------------------------
+  data required time                                             0.49
+  data arrival time                                             -0.79
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.29
+
+
+  Startpoint: wr_ptr_bin_reg[2]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Endpoint: mem_reg[1][2]
+               (rising edge-triggered flip-flop clocked by wr_clk)
+  Last common pin: ZCTSBUF_3294_f_2084/Y
+  Path Group: wr_clk
+  Path Type: min
+
+  Point                                               Incr       Path
+  --------------------------------------------------------------------------
+  clock wr_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.25       0.25
+  wr_ptr_bin_reg[2]/CLK (DFFARX1_HVT)                 0.00       0.25 r
+  wr_ptr_bin_reg[2]/QN (DFFARX1_HVT)                  0.23 &     0.48 r
+  U311/Y (NAND3X2_HVT)                                0.19 &     0.67 f
+  U400/Y (AO22X1_HVT)                                 0.09 &     0.77 f
+  mem_reg[1][2]/D (DFFX1_HVT)                         0.00 &     0.77 f
+  data arrival time                                              0.77
+
+  clock wr_clk (rise edge)                            0.00       0.00
+  clock network delay (propagated)                    0.26       0.26
+  clock reconvergence pessimism                      -0.00       0.25
+  clock uncertainty                                   0.20       0.45
+  mem_reg[1][2]/CLK (DFFX1_HVT)                                  0.45 r
+  library hold time                                   0.01       0.47
+  data required time                                             0.47
+  --------------------------------------------------------------------------
+  data required time                                             0.47
+  data arrival time                                             -0.77
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.30
+
+Warning: report_timing has satisfied the max_paths criteria. There are 95 further endpoints which have paths of interest with slack less than   100.00 that were not considered when generating this report. (UITE-502)
+
+1

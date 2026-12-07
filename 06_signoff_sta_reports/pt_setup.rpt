@@ -1,0 +1,305 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-slack_lesser_than 100.00
+	-max_paths 10
+	-sort_by slack
+Design : async_fifo
+Version: T-2022.03-SP2
+Date   : Mon Dec  7 01:48:05 2026
+****************************************
+
+
+  Startpoint: dout_reg[3]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout[3] (output port clocked by rd_clk)
+  Path Group: rd_clk
+  Path Type: max
+
+  Point                                             Incr       Path
+  ------------------------------------------------------------------------
+  clock rd_clk (rise edge)                          0.00       0.00
+  clock network delay (propagated)                  0.30       0.30
+  dout_reg[3]/CLK (DFFARX1_HVT)                     0.00       0.30 r
+  dout_reg[3]/Q (DFFARX1_HVT)                       0.26 &     0.56 f
+  copt_h_inst_3313/Y (DELLN1X2_HVT)                 0.34 &     0.90 f
+  dout[3] (out)                                     0.00 &     0.90 f
+  data arrival time                                            0.90
+
+  clock rd_clk (rise edge)                          8.00       8.00
+  clock network delay (propagated)                  0.00       8.00
+  clock reconvergence pessimism                     0.00       8.00
+  clock uncertainty                                -0.20       7.80
+  output external delay                            -2.00       5.80
+  data required time                                           5.80
+  ------------------------------------------------------------------------
+  data required time                                           5.80
+  data arrival time                                           -0.90
+  ------------------------------------------------------------------------
+  slack (MET)                                                  4.90
+
+
+  Startpoint: dout_reg[4]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout[4] (output port clocked by rd_clk)
+  Path Group: rd_clk
+  Path Type: max
+
+  Point                                             Incr       Path
+  ------------------------------------------------------------------------
+  clock rd_clk (rise edge)                          0.00       0.00
+  clock network delay (propagated)                  0.30       0.30
+  dout_reg[4]/CLK (DFFARX1_HVT)                     0.00       0.30 r
+  dout_reg[4]/Q (DFFARX1_HVT)                       0.26 &     0.57 f
+  copt_h_inst_3314/Y (DELLN1X2_HVT)                 0.33 &     0.90 f
+  dout[4] (out)                                     0.00 &     0.90 f
+  data arrival time                                            0.90
+
+  clock rd_clk (rise edge)                          8.00       8.00
+  clock network delay (propagated)                  0.00       8.00
+  clock reconvergence pessimism                     0.00       8.00
+  clock uncertainty                                -0.20       7.80
+  output external delay                            -2.00       5.80
+  data required time                                           5.80
+  ------------------------------------------------------------------------
+  data required time                                           5.80
+  data arrival time                                           -0.90
+  ------------------------------------------------------------------------
+  slack (MET)                                                  4.90
+
+
+  Startpoint: dout_reg[6]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout[6] (output port clocked by rd_clk)
+  Path Group: rd_clk
+  Path Type: max
+
+  Point                                           Incr       Path
+  ----------------------------------------------------------------------
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.30       0.30
+  dout_reg[6]/CLK (DFFARX1_HVT)                   0.00       0.30 r
+  dout_reg[6]/Q (DFFARX1_HVT)                     0.30 &     0.61 r
+  dout[6] (out)                                   0.00 &     0.61 r
+  data arrival time                                          0.61
+
+  clock rd_clk (rise edge)                        8.00       8.00
+  clock network delay (propagated)                0.00       8.00
+  clock reconvergence pessimism                   0.00       8.00
+  clock uncertainty                              -0.20       7.80
+  output external delay                          -2.00       5.80
+  data required time                                         5.80
+  ----------------------------------------------------------------------
+  data required time                                         5.80
+  data arrival time                                         -0.61
+  ----------------------------------------------------------------------
+  slack (MET)                                                5.19
+
+
+  Startpoint: dout_reg[5]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout[5] (output port clocked by rd_clk)
+  Path Group: rd_clk
+  Path Type: max
+
+  Point                                           Incr       Path
+  ----------------------------------------------------------------------
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.30       0.30
+  dout_reg[5]/CLK (DFFARX1_HVT)                   0.00       0.30 r
+  dout_reg[5]/Q (DFFARX1_HVT)                     0.30 &     0.61 r
+  dout[5] (out)                                   0.00 &     0.61 r
+  data arrival time                                          0.61
+
+  clock rd_clk (rise edge)                        8.00       8.00
+  clock network delay (propagated)                0.00       8.00
+  clock reconvergence pessimism                   0.00       8.00
+  clock uncertainty                              -0.20       7.80
+  output external delay                          -2.00       5.80
+  data required time                                         5.80
+  ----------------------------------------------------------------------
+  data required time                                         5.80
+  data arrival time                                         -0.61
+  ----------------------------------------------------------------------
+  slack (MET)                                                5.19
+
+
+  Startpoint: dout_reg[1]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout[1] (output port clocked by rd_clk)
+  Path Group: rd_clk
+  Path Type: max
+
+  Point                                           Incr       Path
+  ----------------------------------------------------------------------
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.30       0.30
+  dout_reg[1]/CLK (DFFARX1_HVT)                   0.00       0.30 r
+  dout_reg[1]/Q (DFFARX1_HVT)                     0.30 &     0.60 r
+  dout[1] (out)                                   0.00 &     0.60 r
+  data arrival time                                          0.60
+
+  clock rd_clk (rise edge)                        8.00       8.00
+  clock network delay (propagated)                0.00       8.00
+  clock reconvergence pessimism                   0.00       8.00
+  clock uncertainty                              -0.20       7.80
+  output external delay                          -2.00       5.80
+  data required time                                         5.80
+  ----------------------------------------------------------------------
+  data required time                                         5.80
+  data arrival time                                         -0.60
+  ----------------------------------------------------------------------
+  slack (MET)                                                5.20
+
+
+  Startpoint: dout_reg[7]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout[7] (output port clocked by rd_clk)
+  Path Group: rd_clk
+  Path Type: max
+
+  Point                                           Incr       Path
+  ----------------------------------------------------------------------
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.30       0.30
+  dout_reg[7]/CLK (DFFARX1_HVT)                   0.00       0.30 r
+  dout_reg[7]/Q (DFFARX1_HVT)                     0.30 &     0.60 r
+  dout[7] (out)                                   0.00 &     0.60 r
+  data arrival time                                          0.60
+
+  clock rd_clk (rise edge)                        8.00       8.00
+  clock network delay (propagated)                0.00       8.00
+  clock reconvergence pessimism                   0.00       8.00
+  clock uncertainty                              -0.20       7.80
+  output external delay                          -2.00       5.80
+  data required time                                         5.80
+  ----------------------------------------------------------------------
+  data required time                                         5.80
+  data arrival time                                         -0.60
+  ----------------------------------------------------------------------
+  slack (MET)                                                5.20
+
+
+  Startpoint: dout_reg[0]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout[0] (output port clocked by rd_clk)
+  Path Group: rd_clk
+  Path Type: max
+
+  Point                                           Incr       Path
+  ----------------------------------------------------------------------
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.30       0.30
+  dout_reg[0]/CLK (DFFARX1_HVT)                   0.00       0.30 r
+  dout_reg[0]/Q (DFFARX1_HVT)                     0.29 &     0.59 r
+  dout[0] (out)                                   0.00 &     0.59 r
+  data arrival time                                          0.59
+
+  clock rd_clk (rise edge)                        8.00       8.00
+  clock network delay (propagated)                0.00       8.00
+  clock reconvergence pessimism                   0.00       8.00
+  clock uncertainty                              -0.20       7.80
+  output external delay                          -2.00       5.80
+  data required time                                         5.80
+  ----------------------------------------------------------------------
+  data required time                                         5.80
+  data arrival time                                         -0.59
+  ----------------------------------------------------------------------
+  slack (MET)                                                5.21
+
+
+  Startpoint: empty_reg (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: empty (output port clocked by rd_clk)
+  Path Group: rd_clk
+  Path Type: max
+
+  Point                                           Incr       Path
+  ----------------------------------------------------------------------
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.30       0.30
+  empty_reg/CLK (DFFASX1_HVT)                     0.00       0.30 r
+  empty_reg/Q (DFFASX1_HVT)                       0.29 &     0.59 f
+  empty (out)                                     0.00 &     0.59 f
+  data arrival time                                          0.59
+
+  clock rd_clk (rise edge)                        8.00       8.00
+  clock network delay (propagated)                0.00       8.00
+  clock reconvergence pessimism                   0.00       8.00
+  clock uncertainty                              -0.20       7.80
+  output external delay                          -2.00       5.80
+  data required time                                         5.80
+  ----------------------------------------------------------------------
+  data required time                                         5.80
+  data arrival time                                         -0.59
+  ----------------------------------------------------------------------
+  slack (MET)                                                5.21
+
+
+  Startpoint: dout_reg[2]
+               (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: dout[2] (output port clocked by rd_clk)
+  Path Group: rd_clk
+  Path Type: max
+
+  Point                                           Incr       Path
+  ----------------------------------------------------------------------
+  clock rd_clk (rise edge)                        0.00       0.00
+  clock network delay (propagated)                0.30       0.30
+  dout_reg[2]/CLK (DFFARX1_HVT)                   0.00       0.30 r
+  dout_reg[2]/Q (DFFARX1_HVT)                     0.29 &     0.59 r
+  dout[2] (out)                                   0.00 &     0.59 r
+  data arrival time                                          0.59
+
+  clock rd_clk (rise edge)                        8.00       8.00
+  clock network delay (propagated)                0.00       8.00
+  clock reconvergence pessimism                   0.00       8.00
+  clock uncertainty                              -0.20       7.80
+  output external delay                          -2.00       5.80
+  data required time                                         5.80
+  ----------------------------------------------------------------------
+  data required time                                         5.80
+  data arrival time                                         -0.59
+  ----------------------------------------------------------------------
+  slack (MET)                                                5.21
+
+
+  Startpoint: empty_reg (rising edge-triggered flip-flop clocked by rd_clk)
+  Endpoint: empty_reg (rising edge-triggered flip-flop clocked by rd_clk)
+  Last common pin: ZCTSBUF_1111_f_1929/Y
+  Path Group: rd_clk
+  Path Type: max
+
+  Point                                             Incr       Path
+  ------------------------------------------------------------------------
+  clock rd_clk (rise edge)                          0.00       0.00
+  clock network delay (propagated)                  0.30       0.30
+  empty_reg/CLK (DFFASX1_HVT)                       0.00       0.30 r
+  empty_reg/QN (DFFASX1_HVT)                        0.23 &     0.53 r
+  U316/Y (NAND2X0_HVT)                              0.53 &     1.07 f
+  HFSINV_33_fp_89/Y (INVX0_HVT)                     0.10 &     1.17 r
+  U323/Y (AND4X1_HVT)                               0.24 &     1.41 r
+  U325/SO (HADDX1_HVT)                              0.18 &     1.59 f
+  ctmTdsLR_1_1044/Y (MUX21X1_HVT)                   0.16 &     1.75 f
+  U331/SO (HADDX1_HVT)                              0.14 &     1.89 f
+  copt_h_inst_3320/Y (DELLN1X2_HVT)                 0.32 &     2.21 f
+  U335/Y (NOR4X1_HVT)                               0.18 &     2.39 r
+  empty_reg/D (DFFASX1_HVT)                         0.00 &     2.39 r
+  data arrival time                                            2.39
+
+  clock rd_clk (rise edge)                          8.00       8.00
+  clock network delay (propagated)                  0.29       8.29
+  clock reconvergence pessimism                     0.02       8.30
+  clock uncertainty                                -0.20       8.10
+  empty_reg/CLK (DFFASX1_HVT)                                  8.10 r
+  library setup time                               -0.06       8.05
+  data required time                                           8.05
+  ------------------------------------------------------------------------
+  data required time                                           8.05
+  data arrival time                                           -2.39
+  ------------------------------------------------------------------------
+  slack (MET)                                                  5.66
+
+Warning: report_timing has satisfied the max_paths criteria. There are 95 further endpoints which have paths of interest with slack less than   100.00 that were not considered when generating this report. (UITE-502)
+
+1

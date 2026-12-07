@@ -1,0 +1,127 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : async_fifo
+Version: T-2022.03-SP2
+Date   : Mon Dec  7 01:48:05 2026
+****************************************
+
+
+
+
+   max_capacitance
+
+                             Required        Actual
+   Pin                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   buf_drc_cln3074/Y           16.00          30.58         -14.58  (VIOLATED)
+   U316/Y                       8.00          19.71         -11.71  (VIOLATED)
+   U320/Y                       8.00          17.58          -9.58  (VIOLATED)
+   U295/Y                       8.00          16.29          -8.29  (VIOLATED)
+   U194/Y                       8.00          12.84          -4.84  (VIOLATED)
+   U193/Y                       8.00          11.56          -3.56  (VIOLATED)
+   ZCTSBUF_3120_f_2081/Y       16.00          18.26          -2.26  (VIOLATED)
+   U309/Y                       8.00           9.50          -1.50  (VIOLATED)
+   U192/Y                       8.00           9.09          -1.09  (VIOLATED)
+   U417/Y                       8.00           8.54          -0.54  (VIOLATED)
+   U410/Y                       8.00           8.48          -0.48  (VIOLATED)
+   U414/Y                       8.00           8.23          -0.23  (VIOLATED)
+   U411/Y                       8.00           8.02          -0.02  (VIOLATED)
+
+
+   max_transition
+
+                             Required        Actual
+   Pin                      Transition     Transition        Slack
+   -----------------------------------------------------------------
+   U316/Y                       0.50           0.74          -0.24  (VIOLATED)
+   ctmTdsLR_1_1023/S0           0.50           0.74          -0.24  (VIOLATED)
+   ctmTdsLR_1_1017/S0           0.50           0.74          -0.24  (VIOLATED)
+   ctmTdsLR_1_1024/S0           0.50           0.74          -0.24  (VIOLATED)
+   ctmTdsLR_1_1022/S0           0.50           0.74          -0.24  (VIOLATED)
+   ctmTdsLR_1_1019/S0           0.50           0.74          -0.24  (VIOLATED)
+   ctmTdsLR_1_1021/S0           0.50           0.74          -0.24  (VIOLATED)
+   ctmTdsLR_1_1018/S0           0.50           0.74          -0.24  (VIOLATED)
+   HFSINV_76_fp_87/A            0.50           0.74          -0.24  (VIOLATED)
+   HFSINV_33_fp_89/A            0.50           0.74          -0.24  (VIOLATED)
+   ctmTdsLR_1_1020/S0           0.50           0.74          -0.24  (VIOLATED)
+   HFSINV_15_fp_88/A            0.50           0.74          -0.24  (VIOLATED)
+   HFSINV_2_fp_86/A             0.50           0.74          -0.24  (VIOLATED)
+   U317/A3                      0.50           0.74          -0.24  (VIOLATED)
+   U194/Y                       0.50           0.70          -0.20  (VIOLATED)
+   U405/A3                      0.50           0.70          -0.20  (VIOLATED)
+   U409/A3                      0.50           0.70          -0.20  (VIOLATED)
+   U404/A3                      0.50           0.70          -0.20  (VIOLATED)
+   U403/A3                      0.50           0.70          -0.20  (VIOLATED)
+   HFSINV_184_f_23/A            0.50           0.70          -0.20  (VIOLATED)
+   U408/A3                      0.50           0.70          -0.20  (VIOLATED)
+   U402/A3                      0.50           0.70          -0.20  (VIOLATED)
+   U407/A3                      0.50           0.70          -0.20  (VIOLATED)
+   U406/A3                      0.50           0.70          -0.20  (VIOLATED)
+   HFSINV_101_f_22/A            0.50           0.70          -0.20  (VIOLATED)
+   U320/Y                       0.50           0.67          -0.17  (VIOLATED)
+   U321/A3                      0.50           0.67          -0.17  (VIOLATED)
+   ctmTdsLR_1_1039/S0           0.50           0.67          -0.17  (VIOLATED)
+   ctmTdsLR_1_1043/S0           0.50           0.67          -0.17  (VIOLATED)
+   ctmTdsLR_1_1037/S0           0.50           0.67          -0.17  (VIOLATED)
+   ctmTdsLR_1_1038/S0           0.50           0.67          -0.17  (VIOLATED)
+   ctmTdsLR_1_1042/S0           0.50           0.67          -0.17  (VIOLATED)
+   ctmTdsLR_1_1041/S0           0.50           0.67          -0.17  (VIOLATED)
+   ctmTdsLR_1_1036/S0           0.50           0.67          -0.17  (VIOLATED)
+   ctmTdsLR_1_1040/S0           0.50           0.67          -0.17  (VIOLATED)
+   HFSINV_302_f_20/A            0.50           0.64          -0.14  (VIOLATED)
+   HFSINV_515_f_19/A            0.50           0.64          -0.14  (VIOLATED)
+   U370/A3                      0.50           0.64          -0.14  (VIOLATED)
+   U371/A3                      0.50           0.64          -0.14  (VIOLATED)
+   U372/A3                      0.50           0.64          -0.14  (VIOLATED)
+   U373/A3                      0.50           0.64          -0.14  (VIOLATED)
+   U374/A3                      0.50           0.64          -0.14  (VIOLATED)
+   U375/A3                      0.50           0.64          -0.14  (VIOLATED)
+   U376/A3                      0.50           0.64          -0.14  (VIOLATED)
+   U377/A3                      0.50           0.64          -0.14  (VIOLATED)
+   U193/Y                       0.50           0.64          -0.14  (VIOLATED)
+   U339/A2                      0.50           0.62          -0.12  (VIOLATED)
+   ctmTdsLR_1_1026/S0           0.50           0.62          -0.12  (VIOLATED)
+   ctmTdsLR_1_1028/S0           0.50           0.62          -0.12  (VIOLATED)
+   ctmTdsLR_1_1029/S0           0.50           0.62          -0.12  (VIOLATED)
+   ctmTdsLR_1_1030/S0           0.50           0.62          -0.12  (VIOLATED)
+   ctmTdsLR_1_1031/S0           0.50           0.62          -0.12  (VIOLATED)
+   ctmTdsLR_1_1032/S0           0.50           0.62          -0.12  (VIOLATED)
+   ctmTdsLR_1_1033/S0           0.50           0.62          -0.12  (VIOLATED)
+   ctmTdsLR_1_1034/S0           0.50           0.62          -0.12  (VIOLATED)
+   ctmTdsLR_1_1035/S0           0.50           0.62          -0.12  (VIOLATED)
+   U295/Y                       0.50           0.62          -0.12  (VIOLATED)
+   mem_reg[2][1]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[2][6]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[5][2]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[4][4]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[2][4]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[4][5]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[5][5]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[1][5]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[5][7]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[5][0]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[7][5]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[4][3]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[5][4]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[4][7]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[7][6]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[5][3]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[4][6]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[5][6]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[6][4]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[0][5]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[4][1]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[5][1]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[0][6]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[3][6]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[3][1]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[3][5]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[4][0]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   mem_reg[7][0]/CLK            0.10           0.12          -0.02  (VIOLATED)
+   buf_drc_cln3074/Y            0.10           0.12          -0.02  (VIOLATED)
+   U309/Y                       0.13           0.14           0.00  (VIOLATED: increase significant digits)
+
+
+1
